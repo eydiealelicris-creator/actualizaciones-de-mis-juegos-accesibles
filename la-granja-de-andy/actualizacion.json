@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "paquete": "com.eydie.lagranjadeandy",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-granja-de-andy-v3/LaGranjaDeAndy.apk",
+  "sha256": "ffd28c3bea147050339c6bbcdcc47d2b97f35c5600f5a4e292b9610e233c0f86",
+  "tamanoBytes": 3350084,
+  "novedades": "Ahora La granja de Andy se puede actualizar desde adentro del juego: en Novedades y en Ajustes está el botón Buscar actualización, para revisar solo cuando tú lo toques si hay una versión nueva. El internet se usa solo para buscar y descargar esa actualización, nunca para jugar, y nada se descarga sin que tú digas que sí. Tus tandas de Novedades, tu diseño desde obra negra, tu avance y tus logros se quedan guardados igual que siempre."
+}
