@@ -1,0 +1,8 @@
+{
+  "versionCode": 10,
+  "paquete": "com.eydie.lafloreriadeandy",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-floreria-de-andy-v10/LaFloreriaDeAndy.apk",
+  "sha256": "7d3cf97e4179053a51ed53bf3614b3db0ab13370769d4b92b2ca1fb6b1d106c1",
+  "tamanoBytes": 2006195,
+  "novedades": "Ahora La florería de Andy se puede actualizar desde adentro del juego: en Novedades y en Ajustes está el botón Buscar actualización, para revisar solo cuando tú lo toques si hay una versión nueva. El internet se usa solo para buscar y descargar esa actualización, nunca para jugar, y nada se descarga sin que tú digas que sí. Tus tandas de Novedades, tu diseño desde obra negra, tu avance y tus logros se quedan guardados igual que siempre."
+}
