@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "paquete": "com.eydie.lajugueteriadeandy",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-jugueteria-de-andy-v4/LaJugueteriaDeAndy.apk",
+  "sha256": "f4ae91f0c86edf0a0856e920643df553e20d522b1564e649e37a89e5fae8b473",
+  "tamanoBytes": 2432604,
+  "novedades": "Ahora La juguetería de Andy se puede actualizar desde adentro del juego: en Novedades y en Ajustes está el botón Buscar actualización, para revisar solo cuando tú lo toques si hay una versión nueva. El internet se usa solo para buscar y descargar esa actualización, nunca para jugar, y nada se descarga sin que tú digas que sí. Tus tandas de Novedades, tu diseño, tu avance y tus logros se quedan guardados igual que siempre."
+}
