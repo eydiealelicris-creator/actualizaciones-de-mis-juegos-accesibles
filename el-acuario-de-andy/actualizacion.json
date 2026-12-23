@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "paquete": "com.eydie.elacuariodeandy",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/el-acuario-de-andy-v3/ElAcuarioDeAndy.apk",
+  "sha256": "b281cb0a86c992783c0d22363329bb435d8c686220354ccf24895f568bbb8257",
+  "tamanoBytes": 2887562,
+  "novedades": "Ahora El acuario de Andy se puede actualizar desde adentro del juego: en Novedades y en Ajustes está el botón Buscar actualización, para revisar solo cuando tú lo toques si hay una versión nueva. El internet se usa solo para buscar y descargar esa actualización, nunca para jugar, y nada se descarga sin que tú digas que sí. Tus tandas de Novedades, tu diseño desde obra negra, tu avance y tus logros se quedan guardados igual que siempre."
+}
