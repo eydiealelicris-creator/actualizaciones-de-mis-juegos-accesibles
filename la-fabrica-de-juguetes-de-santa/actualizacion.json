@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
+  "versionCode": 5,
   "paquete": "com.eydie.lafabricadejuguetesdesanta",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-fabrica-de-juguetes-de-santa-v4/LaFabricaDeJuguetesDeSanta.apk",
-  "sha256": "8626a9db5f56eec9962703d750a64101e1f0567ba08de633ca2fadedcfc76d79",
-  "tamanoBytes": 3654457,
-  "novedades": "Ahora tu fábrica puede buscar actualizaciones desde adentro, en Novedades y en Ajustes, solo cuando tú lo pidas. Tus tandas de Novedades, tu diseño, tu avance y tus logros se quedan como siempre."
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-fabrica-de-juguetes-de-santa-v5/LaFabricaDeJuguetesDeSanta.apk",
+  "sha256": "12b6014adf97db7230350bcd5b33e4a513b3bd840188317a50101e42cd774883",
+  "tamanoBytes": 3658553,
+  "novedades": "Ahora en los pedidos puedes crear lo que te piden objeto por objeto, tú misma, desde el primer botón del pedido: agarras y encajas cada pieza, pintas, envuelves, escribes la tarjeta y lo entregas por la chimenea. Tu diseño, tu avance y tus logros se quedan como siempre."
 }
