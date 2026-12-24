@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v8/LaHoraDeEydieYAndy.apk",
-  "novedades": "La hora de Alelí y Andy con la voz mexicana de Andy: el saludo al entrar, el aviso si tienes un episodio nuevo esperándote y la despedida al salir ahora se oyen con voz de México, juvenil y suavecita a velocidad normal, nada americano. Al entrar, los episodios empiezan desde el inicio. Tus episodios descargados y tus datos se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v9/LaHoraDeEydieYAndy.apk",
+  "novedades": "La hora de Alelí y Andy: al darle Episodio anterior o Episodio siguiente, el episodio al que pasas empieza siempre desde el inicio. Al entrar a la aplicación también todo empieza desde el inicio, con la voz mexicana de Andy en el saludo, el aviso y la despedida. Tus episodios descargados y tus datos se quedan guardados.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "e3ccc1290ce18dd8a5363c27891bc5d98ee105465415baa05f44ff7ca82f2ede",
+  "sha256": "ac2ec1ed2c47ca298f35ee61dafa972347754ec9841347032d6e57871c6b3677",
   "tamanoBytes": 475889,
-  "versionCode": 8
+  "versionCode": 9
 }
