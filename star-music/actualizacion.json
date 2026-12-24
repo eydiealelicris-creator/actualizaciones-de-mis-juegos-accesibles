@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v86/StarMusic.apk",
-  "novedades": "CD9 The Party World Tour ya no está doble: queda una sola vez el concierto completito en video con todo y la introducción como está en el DVD. Entra directito al tocar Escuchar, sin tardarse y sin volver a dar Reproducir, con excelente sonido, volumen completo y calidad alta. Todo sigue desde adentro de Star Music, sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v87/StarMusic.apk",
+  "novedades": "Corregido de raíz que al dar Escuchar no reproducía: nada suena al entrar a la aplicación y, al tocar Escuchar en cierto video o canción, ese exacto entra luego luego sin volver a dar Reproducir. CD9 The Party World Tour sigue una sola vez, completito en video con todo y la introducción como está en el DVD, con buen sonido, volumen completo y calidad alta. Todo sigue desde adentro de Star Music, sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "50bfc4e2f6f0b6faa32b6803cd2bb1574178cc4221ed73e4412af6746109590e",
+  "sha256": "ae8c5e5010b95dd5be99229a1d1c0397a050c9972c0689157353bc5ba6a84142",
   "tamanoBytes": 12889111,
-  "versionCode": 86
+  "versionCode": 87
 }
