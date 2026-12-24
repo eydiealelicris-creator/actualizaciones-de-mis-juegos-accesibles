@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v83/StarMusic.apk",
-  "novedades": "Como Estrella Sonora de Andy, todo desde adentro de Star Music: escoger, reproducir, controles, Transmitir, Descargar sin conexión con Premium y Novedades, sin que ningún botón ni error te saque a YouTube Music o Spotify. Los dos videos de CD9 The Party World Tour reintentan por etapas con ese mismo video exacto, sin poner otro. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v84/StarMusic.apk",
+  "novedades": "Al tocar Escuchar, todo entra luego luego en Star Music: canciones, videos y conciertos, incluidos los dos de CD9 The Party World Tour, sin volver a dar Reproducir. El reproductor ya viene precargado desde que abres y reintenta solo adentro con ese mismo video exacto, sin poner otro cantante. Todo sigue desde adentro, como Estrella Sonora de Andy. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "6c1ab314856b14bfc8a23aa5bf42f48a94a7b30a81aea3024a8807dffd8295cf",
+  "sha256": "70ca5b3ec10009d97b153ca82ba49535df5aa1b24479e97ae710947fa3ca0592",
   "tamanoBytes": 12889111,
-  "versionCode": 83
+  "versionCode": 84
 }
