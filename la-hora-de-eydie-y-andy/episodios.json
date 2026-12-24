@@ -39,6 +39,16 @@
       "fecha": "cuarto",
       "huella": "9e17c20933f3be9c40a5759d08dc828c725cdab7b63f48bbd6cdbd0e52ab554f",
       "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-cinco",
+      "titulo": "Telenovelas infantiles: veintitrés historias completas",
+      "tema": "Novelas",
+      "duracion": "una hora y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cinco/episodio-cinco.mp3",
+      "fecha": "quinto",
+      "huella": "bd66ea86df528b7fefa3d06512a77d131c135cb32776f97d64fada601c213000",
+      "versionGrabacion": 1
     }
   ]
 }
