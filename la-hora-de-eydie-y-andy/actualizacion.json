@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v12/LaHoraDeEydieYAndy.apk",
-  "novedades": "Estrella Sonora de Andy: nuevo nombre, saludo y despedida con voz mexicana. Títulos actualizados: nueve carreras con Patricio Borghetti, boybands veintiún grupos, Timbiriche, Parchís, Menudo y La Onda Vaselina, y el episodio de chicas. Tus episodios descargados y tus datos se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v13/LaHoraDeEydieYAndy.apk",
+  "novedades": "Estrella Sonora de Andy con música nueva de entrada y salida, y botón grande Cerrar aplicación donde Andy se despide con su voz. Tus episodios descargados y tus datos se quedan guardados.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "dce55f9206979b52eb47f37a7795861cdade08c27e72a29b269418411703eaaa",
-  "tamanoBytes": 492273,
-  "versionCode": 12
+  "sha256": "99e56557b055bcb61145faf53b9a778633686d99c50fde70848896e7ff342289",
+  "tamanoBytes": 484081,
+  "versionCode": 13
 }
