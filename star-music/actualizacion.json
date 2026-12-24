@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v84/StarMusic.apk",
-  "novedades": "Al tocar Escuchar, todo entra luego luego en Star Music: canciones, videos y conciertos, incluidos los dos de CD9 The Party World Tour, sin volver a dar Reproducir. El reproductor ya viene precargado desde que abres y reintenta solo adentro con ese mismo video exacto, sin poner otro cantante. Todo sigue desde adentro, como Estrella Sonora de Andy. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v85/StarMusic.apk",
+  "novedades": "Corregida de raíz la identificación del reproductor oficial adentro de Star Music, que hacía que videos como los dos de CD9 The Party World Tour salieran no disponibles y no entraran luego luego. Al tocar Escuchar todo entra sin volver a dar Reproducir, sin permiso nuevo y sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "70ca5b3ec10009d97b153ca82ba49535df5aa1b24479e97ae710947fa3ca0592",
+  "sha256": "9a3f97e870459403f0440a41bf7fb0e55b17929d9011bfe6d6a6d7303092680f",
   "tamanoBytes": 12889111,
-  "versionCode": 84
+  "versionCode": 85
 }
