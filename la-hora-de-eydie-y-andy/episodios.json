@@ -1,1 +1,44 @@
-{"episodios":[{"id":"episodio-uno","titulo":"Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: nueve carreras","tema":"Música","duracion":"dos horas","url":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-uno/episodio-uno.mp3","fecha":"primero"},{"id":"episodio-dos","titulo":"Boybands de los noventa a hoy: veintiún grupos","tema":"Música","duracion":"tres horas y un poquito más","url":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-dos/episodio-dos.mp3","fecha":"segundo"},{"id":"episodio-tres","titulo":"Timbiriche, Parchís, Menudo y La Onda Vaselina: cuatro grupos","tema":"Música","duracion":"dos horas y un poquito más","url":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-tres/episodio-tres.mp3","fecha":"tercero"},{"id":"episodio-cuatro","titulo":"Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allison Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas","tema":"Música","duracion":"tres horas","url":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cuatro/episodio-cuatro.mp3","fecha":"cuarto"}]}
+{
+  "episodios": [
+    {
+      "id": "episodio-uno",
+      "titulo": "Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: nueve carreras",
+      "tema": "Música",
+      "duracion": "dos horas",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-uno/episodio-uno.mp3",
+      "fecha": "primero",
+      "huella": "05ab7ffede500cdcb6a46e8152a6b9147ce4d32a459162608c2f106cd309cb08",
+      "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-dos",
+      "titulo": "Boybands de los noventa a hoy: veintiún grupos",
+      "tema": "Música",
+      "duracion": "tres horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-dos/episodio-dos.mp3",
+      "fecha": "segundo",
+      "huella": "7cd4abe2bf8fcdb9b50f46a2c27896a8b43e64945dc44901012ca6a7d1f07f58",
+      "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-tres",
+      "titulo": "Timbiriche, Parchís, Menudo y La Onda Vaselina: cuatro grupos",
+      "tema": "Música",
+      "duracion": "dos horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-tres/episodio-tres.mp3",
+      "fecha": "tercero",
+      "huella": "3d642b1c9da886d45fcafb68934c01518c9324b8acb1cd888054d86483639c9d",
+      "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-cuatro",
+      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allison Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas",
+      "tema": "Música",
+      "duracion": "tres horas",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cuatro/episodio-cuatro.mp3",
+      "fecha": "cuarto",
+      "huella": "9e17c20933f3be9c40a5759d08dc828c725cdab7b63f48bbd6cdbd0e52ab554f",
+      "versionGrabacion": 2
+    }
+  ]
+}

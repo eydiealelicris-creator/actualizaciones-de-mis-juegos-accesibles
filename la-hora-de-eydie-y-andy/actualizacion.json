@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v14/LaHoraDeEydieYAndy.apk",
-  "novedades": "Estrella Sonora de Andy: escala musical de piano hacia arriba al abrir y hacia abajo al cerrar con Cerrar aplicación. Tus episodios y datos se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v15/LaHoraDeEydieYAndy.apk",
+  "novedades": "Estrella Sonora de Andy: al tocar Buscar episodios nuevos, si la grabación de un episodio cambió, la grabación anterior se quita de tu teléfono y te avisa descargar de nuevo la nueva, en los cuatro episodios. Tus favoritos y temas pedidos se quedan guardados.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "800354cf9bba9d5d3ecccf708b421ae10c411bb6a5e20b8df4e11d83c0ddddfa",
+  "sha256": "febdc8c8b14933d2954e91f67982ac7e8d541819c7eb5e1a8412bc15af71173b",
   "tamanoBytes": 529137,
-  "versionCode": 14
+  "versionCode": 15
 }
