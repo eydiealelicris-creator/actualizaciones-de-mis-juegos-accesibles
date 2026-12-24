@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v9/LaHoraDeEydieYAndy.apk",
-  "novedades": "La hora de Alelí y Andy: al darle Episodio anterior o Episodio siguiente, el episodio al que pasas empieza siempre desde el inicio. Al entrar a la aplicación también todo empieza desde el inicio, con la voz mexicana de Andy en el saludo, el aviso y la despedida. Tus episodios descargados y tus datos se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v12/LaHoraDeEydieYAndy.apk",
+  "novedades": "Estrella Sonora de Andy: nuevo nombre, saludo y despedida con voz mexicana. Títulos actualizados: nueve carreras con Patricio Borghetti, boybands veintiún grupos, Timbiriche, Parchís, Menudo y La Onda Vaselina, y el episodio de chicas. Tus episodios descargados y tus datos se quedan guardados.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "ac2ec1ed2c47ca298f35ee61dafa972347754ec9841347032d6e57871c6b3677",
-  "tamanoBytes": 475889,
-  "versionCode": 9
+  "sha256": "dce55f9206979b52eb47f37a7795861cdade08c27e72a29b269418411703eaaa",
+  "tamanoBytes": 492273,
+  "versionCode": 12
 }
