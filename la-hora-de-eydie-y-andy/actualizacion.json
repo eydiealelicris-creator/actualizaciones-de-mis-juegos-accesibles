@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v17/LaHoraDeEydieYAndy.apk",
-  "novedades": "Estrella Sonora de Andy: Novedades quedó hasta arriba, primerito en el inicio, para encontrarlo luego luego. Todo lo demás se queda como estaba.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v18/LaHoraDeEydieYAndy.apk",
+  "novedades": "Estrella Sonora de Andy: ahora cada episodio continúa donde te quedaste al volver a entrar, en todos los episodios. Tu avance ya guardado se conserva exacto al actualizar, sin reiniciar; Continuar escuchando donde me quedé y episodio anterior y siguiente retoman el lugar guardado de cada episodio.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "afa9ffdee98b2054f4a8c0c64d21010160331029a22d1d4d7b2c6e63d2853292",
-  "tamanoBytes": 529137,
-  "versionCode": 17
+  "sha256": "a3dd30c791bd8b7c7e5227530f46959a49b1e4612b80c09058b4934465f7c022",
+  "tamanoBytes": 533233,
+  "versionCode": 18
 }
