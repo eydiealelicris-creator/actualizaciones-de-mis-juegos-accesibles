@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v90/StarMusic.apk",
-  "novedades": "Lo de Santa y Rudolf se mantiene igual: al entrar, Santa y Rudolf quedan a los lados del nombre Estrella Musical de Andy, y en Ajustes sigue Fondos de Estrella Musical de Andy, con Santa y Rudolf en Navidad. Ese fondo cambia los colores de todos los botones y de toda la interfaz, y esa opción no se quita. Novedades sigue hasta arriba, primerito, los álbumes y conciertos entran luego luego al tocar Escuchar y al entrar el reproductor se mantiene en pausa hasta que tocas play o Escuchar. Todo desde adentro, sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v91/StarMusic.apk",
+  "novedades": "Corregí de raíz el concierto en video de CD9 The Party World Tour para que desde Reproducir o Escuchar se oiga luego luego, una sola vez, completito con la introducción como en el DVD y buen sonido, y mi saludo con mi voz al abrir para que sí se escuche. Agregué exactos El adiós de Jeans en vivo en el Teatro Metropólitan completito en video, CD9 The Party Tour en el Teatro Metropólitan (Love & Live Edition) completito y, con Martín Ricca, Amigos por siempre: En la ruta de la amistad, concierto final completito en video. Novedades sigue hasta arriba, primerito, Santa y Rudolf se mantienen a los lados del nombre y en Ajustes, y todo desde adentro sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "e816652578baa299d2e7e4ff031cf1b89535685a2583585bfe1a337013cf7d14",
+  "sha256": "6c895c36c743bc675dba7bcec71ec2cff3d8dfa550eeb178f3eab31a0a02da8d",
   "tamanoBytes": 12917783,
-  "versionCode": 90
+  "versionCode": 91
 }
