@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v16/LaHoraDeEydieYAndy.apk",
-  "novedades": "Estrella Sonora de Andy: al abrir la aplicación y al buscar episodios nuevos se revisan las grabaciones guardadas; la anterior se quita y te avisa descargar la nueva. Ya no está la opción de compartir episodios con Diego.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v17/LaHoraDeEydieYAndy.apk",
+  "novedades": "Estrella Sonora de Andy: Novedades quedó hasta arriba, primerito en el inicio, para encontrarlo luego luego. Todo lo demás se queda como estaba.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "c19b3abe10b73fffa8e28771cd0f1724230671ddfd4c39254dae5ca5d636896d",
+  "sha256": "afa9ffdee98b2054f4a8c0c64d21010160331029a22d1d4d7b2c6e63d2853292",
   "tamanoBytes": 529137,
-  "versionCode": 16
+  "versionCode": 17
 }
