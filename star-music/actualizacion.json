@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v89/StarMusic.apk",
-  "novedades": "Ahora me llamo Estrella Musical de Andy, en la etiqueta, en los textos y en mi saludo, también para un amigo. Novedades sigue hasta arriba, primerito, los álbumes y conciertos entran luego luego al tocar Escuchar y al entrar el reproductor se mantiene en pausa hasta que tocas play o Escuchar. Todo desde adentro, sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v90/StarMusic.apk",
+  "novedades": "Lo de Santa y Rudolf se mantiene igual: al entrar, Santa y Rudolf quedan a los lados del nombre Estrella Musical de Andy, y en Ajustes sigue Fondos de Estrella Musical de Andy, con Santa y Rudolf en Navidad. Ese fondo cambia los colores de todos los botones y de toda la interfaz, y esa opción no se quita. Novedades sigue hasta arriba, primerito, los álbumes y conciertos entran luego luego al tocar Escuchar y al entrar el reproductor se mantiene en pausa hasta que tocas play o Escuchar. Todo desde adentro, sin salir a YouTube Music ni Spotify. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "985cb10e7853f1a47104869e27f26709bd148b8120a9cc9a3c44d7449ffcdf89",
+  "sha256": "e816652578baa299d2e7e4ff031cf1b89535685a2583585bfe1a337013cf7d14",
   "tamanoBytes": 12917783,
-  "versionCode": 89
+  "versionCode": 90
 }
