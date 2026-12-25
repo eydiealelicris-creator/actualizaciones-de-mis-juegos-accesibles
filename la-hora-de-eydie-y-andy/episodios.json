@@ -59,6 +59,16 @@
       "fecha": "sexto",
       "huella": "53f82a1c6ab384d2b8a1cd6ba97f8633e91f0479e597a446f516492398d0a3ce",
       "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-siete",
+      "titulo": "Películas navideñas: siete historias completas",
+      "tema": "Películas",
+      "duracion": "una hora y tres cuartos",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-siete/episodio-siete.mp3",
+      "fecha": "séptimo",
+      "huella": "7627e1ff470a18fd2de04543e8837d7eb9bd82f7cc79f88c892173b3715f8b9b",
+      "versionGrabacion": 1
     }
   ]
 }
