@@ -49,6 +49,16 @@
       "fecha": "quinto",
       "huella": "bd66ea86df528b7fefa3d06512a77d131c135cb32776f97d64fada601c213000",
       "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-seis",
+      "titulo": "Telenovelas juveniles: nueve historias completas",
+      "tema": "Novelas",
+      "duracion": "casi una hora",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-seis/episodio-seis.mp3",
+      "fecha": "sexto",
+      "huella": "53f82a1c6ab384d2b8a1cd6ba97f8633e91f0479e597a446f516492398d0a3ce",
+      "versionGrabacion": 1
     }
   ]
 }
