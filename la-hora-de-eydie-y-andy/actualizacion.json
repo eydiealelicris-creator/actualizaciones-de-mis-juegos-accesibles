@@ -1,8 +1,1 @@
-{
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v20/LaHoraDeEydieYAndy.apk",
-  "novedades": "Estrella Sonora de Andy ahora trae el botón grande Comenzar programa primerito tras Novedades en el inicio: al tocarlo suena la melodía Estrella que despierta y luego empieza tu programa completo en orden desde la primera parte, y al terminar cada parte sigue sola la siguiente. Continuar escuchando donde me quedé conserva tu avance exacto.",
-  "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "14705efedca7f98987ed969100db5a2521ba6ba8e9fc323153ee31ec79b31a9a",
-  "tamanoBytes": 652092,
-  "versionCode": 20
-}
+{"apkUrl":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v21/LaHoraDeEydieYAndy.apk","novedades":"Estrella Sonora de Andy corrige la séptima parte de tu programa: Películas navideñas de Disney ya viene dentro de la aplicación, la grabación anterior se quita de tu teléfono para que no siga sonando y la tocas para descargar la nueva. Buscar episodios nuevos y las descargas se piden fresquitas, sin quedarse con copias guardadas viejitas.","paquete":"com.eydie.lahoradeeydieyandy","sha256":"aa0cd33c21be0dbef07a836996600683c4695a8fc480fd77fbc1b369e403c5f5","tamanoBytes":656188,"versionCode":21}
