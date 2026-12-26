@@ -1,0 +1,74 @@
+{
+  "episodios": [
+    {
+      "id": "episodio-uno",
+      "titulo": "Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: nueve carreras",
+      "tema": "Música",
+      "duracion": "casi dos horas",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-uno/episodio-uno.mp3",
+      "fecha": "primero",
+      "huella": "476b3f3b8e3d51c4fbe854aae7131ad2dff440fe14e64f9669a0af4172ba5a12",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-dos",
+      "titulo": "Boybands de los noventa a hoy: veintiún grupos",
+      "tema": "Música",
+      "duracion": "tres horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-dos/episodio-dos.mp3",
+      "fecha": "segundo",
+      "huella": "7cd4abe2bf8fcdb9b50f46a2c27896a8b43e64945dc44901012ca6a7d1f07f58",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-tres",
+      "titulo": "Timbiriche, Parchís, Menudo y La Onda Vaselina: cuatro grupos",
+      "tema": "Música",
+      "duracion": "dos horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-tres/episodio-tres.mp3",
+      "fecha": "tercero",
+      "huella": "3d642b1c9da886d45fcafb68934c01518c9324b8acb1cd888054d86483639c9d",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-cuatro",
+      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allisson Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas",
+      "tema": "Música",
+      "duracion": "dos horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-cuatro/episodio-cuatro.mp3",
+      "fecha": "cuarto",
+      "huella": "deaf743e4b6e8aa318fb0ba30ead3bca0460c29102096a506ab091c701689636",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-cinco",
+      "titulo": "Telenovelas infantiles: dieciséis historias completas",
+      "tema": "Novelas",
+      "duracion": "casi una hora",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-cinco/episodio-cinco.mp3",
+      "fecha": "quinto",
+      "huella": "f6e6cda7c895ba0285738e7ee6d51dcaba92b975b5e40fbee8385c170bda0f75",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-seis",
+      "titulo": "Telenovelas juveniles: diez historias completas",
+      "tema": "Novelas",
+      "duracion": "una hora y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-seis/episodio-seis.mp3",
+      "fecha": "sexto",
+      "huella": "9c53217c425dda53394ad3c2ab6f699c9a815608c46e557dbbceb616e1a8b28d",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-siete",
+      "titulo": "Películas navideñas de Disney: siete historias completas",
+      "tema": "Películas",
+      "duracion": "una hora y media y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-siete/episodio-siete.mp3",
+      "fecha": "séptimo",
+      "huella": "a4c47971d0e8b76c80e5f0847467dc1293769388218d619c7c2e899948a963a4",
+      "versionGrabacion": 1
+    }
+  ]
+}
