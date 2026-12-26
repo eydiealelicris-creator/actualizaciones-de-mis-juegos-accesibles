@@ -1,1 +1,8 @@
-{"apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/los-mundos-de-fichas-de-andy-v3/LosMundosDeFichasDeAndy.apk", "novedades": "Ahora todas las actividades y todos los minijuegos son más juveniles: retos de diseño con tu equipo en el taller creativo, escape room, carreras urbanas, misterios, torneos de diseño y misiones de rescate, con exposición de tus mundos. Las partes de fichas siguen sonando como fichas de verdad. Con Buscar actualización revisas nuevas versiones solo cuando tú lo pidas.", "paquete": "com.eydie.losmundosdefichasdeandy", "sha256": "e779dd34503613fadd366fd3b42d8ffbfd5cd21d9298a8d383c3ef4463bedc3a", "tamanoBytes": 3874858, "versionCode": 3}
+{
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/los-mundos-de-fichas-de-andy-v4/LosMundosDeFichasDeAndy.apk",
+  "novedades": "Los minijuegos ahora tienen más búsqueda e investigación: el objeto no sale luego luego. Primero investigas las pistas (huellas, marcas, escuchar detrás de las cosas y preguntar a tu equipo), buscas por zonas, revisas rincones y al final lo sacas con una acción, escuchando si suena lejos, más cerca o clarito, con mapa del lugar y pistas graduales. Más interactivos y divertidos, sin perder. Con Buscar actualización revisas nuevas versiones solo cuando tú lo pidas.",
+  "paquete": "com.eydie.losmundosdefichasdeandy",
+  "sha256": "cba9dadb6f13d790d96ec568f9211432e3037d01d2621162a69e644acde31d85",
+  "tamanoBytes": 3883050,
+  "versionCode": 4
+}
