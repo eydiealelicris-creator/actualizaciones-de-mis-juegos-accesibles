@@ -4,11 +4,11 @@
       "id": "episodio-uno",
       "titulo": "Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: nueve carreras",
       "tema": "Música",
-      "duracion": "dos horas",
+      "duracion": "casi dos horas",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-uno/episodio-uno.mp3",
       "fecha": "primero",
-      "huella": "45dee98fd6ba240da7d4fd09000c113b8867a0af9cd7c367553f70e53b2a2308",
-      "versionGrabacion": 4
+      "huella": "476b3f3b8e3d51c4fbe854aae7131ad2dff440fe14e64f9669a0af4172ba5a12",
+      "versionGrabacion": 5
     },
     {
       "id": "episodio-dos",
@@ -32,33 +32,33 @@
     },
     {
       "id": "episodio-cuatro",
-      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allison Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas",
+      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allisson Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas",
       "tema": "Música",
-      "duracion": "tres horas",
+      "duracion": "dos horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cuatro/episodio-cuatro.mp3",
       "fecha": "cuarto",
-      "huella": "9e17c20933f3be9c40a5759d08dc828c725cdab7b63f48bbd6cdbd0e52ab554f",
-      "versionGrabacion": 2
+      "huella": "deaf743e4b6e8aa318fb0ba30ead3bca0460c29102096a506ab091c701689636",
+      "versionGrabacion": 3
     },
     {
       "id": "episodio-cinco",
-      "titulo": "Telenovelas infantiles: veintitrés historias completas",
+      "titulo": "Telenovelas infantiles: dieciséis historias completas",
       "tema": "Novelas",
-      "duracion": "una hora y un poquito más",
+      "duracion": "casi una hora",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cinco/episodio-cinco.mp3",
       "fecha": "quinto",
-      "huella": "bd66ea86df528b7fefa3d06512a77d131c135cb32776f97d64fada601c213000",
-      "versionGrabacion": 1
+      "huella": "f6e6cda7c895ba0285738e7ee6d51dcaba92b975b5e40fbee8385c170bda0f75",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-seis",
-      "titulo": "Telenovelas juveniles: nueve historias completas",
+      "titulo": "Telenovelas juveniles: diez historias completas",
       "tema": "Novelas",
-      "duracion": "casi una hora",
+      "duracion": "una hora y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-seis/episodio-seis.mp3",
       "fecha": "sexto",
-      "huella": "53f82a1c6ab384d2b8a1cd6ba97f8633e91f0479e597a446f516492398d0a3ce",
-      "versionGrabacion": 1
+      "huella": "9c53217c425dda53394ad3c2ab6f699c9a815608c46e557dbbceb616e1a8b28d",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-siete",
