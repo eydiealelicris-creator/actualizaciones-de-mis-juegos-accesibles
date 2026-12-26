@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "paquete": "com.eydie.lanavidaddeandy",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-navidad-de-andy-v7/LaNavidadDeAndy.apk",
-  "sha256": "361166a862bf3af3d35cbc3d74ef871cc86e94117dc8d65bf00fa3403c56811a",
-  "tamanoBytes": 4174133,
-  "novedades": "Ahora tu Navidad puede buscar actualizaciones desde adentro, en Novedades y en Ajustes, solo cuando tú lo pidas. Tus tandas de Novedades, tu diseño, tu avance y tus logros se quedan como siempre."
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-navidad-de-andy-v8/LaNavidadDeAndy.apk",
+  "sha256": "3f526a228660b04e7b3a9209358c0097ddc9573bc2da9e3a84bc86afc9650294",
+  "tamanoBytes": 4178229,
+  "novedades": "Actividades y minijuegos más juveniles, con buscar e investigar pistas por zonas y rincones: lo que necesitas tarda un poco en salir y cada búsqueda dice qué encontraste. Tu diseño, tu avance y tus logros se quedan como siempre."
 }
