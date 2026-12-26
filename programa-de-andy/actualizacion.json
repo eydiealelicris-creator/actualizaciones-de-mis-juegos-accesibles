@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-v1/ProgramaDeAndy.apk",
-  "novedades": "Programa de Andy: el programa de Andy para sus amigos, con saludo de amigo, un solo programa grande y Novedades con Buscar actualización y Buscar episodios nuevos.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-v2/ProgramaDeAndy.apk",
+  "novedades": "Amigos, tienen una actualización de Programa de Andy: los avisos de actualización y de partes nuevas ahora les hablan a ustedes, amigos.",
   "paquete": "com.eydie.estrellasonoraparaamigos",
-  "sha256": "8d831b6db71e8f1d92b0d4e40296fe918bc013eb20b006fd0bbcba8a5c71a87b",
+  "sha256": "04169b81a6581c3f17e33b80a9d3cd9101f6e2c6c4f916db9d3048334c54e2cb",
   "tamanoBytes": 676668,
-  "versionCode": 1
+  "versionCode": 2
 }
