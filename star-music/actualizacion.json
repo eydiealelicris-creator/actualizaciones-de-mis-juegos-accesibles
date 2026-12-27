@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v94/EstrellaMusicalDeAndy.apk",
-  "novedades": "Corregí de raíz que Estrella Musical de Andy no reproducía: tus canciones ya encontradas antes ya no se buscan otra vez, tocar Reproducir y pausa mientras una canción está buscando o entrando ya no lo cancela sino que lo intenta otra vez, tus botones de adentro mandan aunque lo último haya sonado fuera, y el reproductor oficial ya se puede tocar y alcanzar con tu lector como respaldo si no entra solo. Todo sigue sonando adentro con tus botones, Transmitir primerito, Novedades hasta arriba primerito, audífonos Bluetooth para lo que suena adentro, mi saludo al abrir igual sin repetirse encima de tu música, Santa y Rudolf se quedan y el fondo de Navidad sigue cambiando los colores de todos los botones. CD9 The Party World Tour sigue una sola vez, completito en video con la introducción como en el DVD, entrando luego luego al tocar Escuchar. Honesto: lo embebido no suena con la pantalla apagada; la música guardada como archivo en tu teléfono sí suena adentro sin internet. Tus listas, tu radio y tus ajustes se quedan guardados.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/star-music-v95/EstrellaMusicalDeAndy.apk",
+  "novedades": "Corregí de raíz que Estrella Musical de Andy seguía sin reproducir: ahora el reproductor oficial nace directo adentro con tu canción o concierto exacto, como CD9 The Party World Tour una sola vez completito en video con la introducción como en el DVD, con permiso de sonar luego luego al tocar Escuchar, sin salir a YouTube Music y sin otro programa encima trabándolo. Todo sigue sonando adentro con tus botones, Transmitir primerito, Novedades hasta arriba primerito, audífonos Bluetooth para lo que suena adentro, mi saludo al abrir igual sin repetirse encima de tu música, Santa y Rudolf se quedan y el fondo de Navidad sigue cambiando los colores de todos los botones. Honesto: lo embebido no suena con la pantalla apagada; la música guardada como archivo en tu teléfono sí suena adentro sin internet. Tus listas, tu radio y tus ajustes se quedan guardados.",
   "paquete": "com.eydie.starmusic",
-  "sha256": "a3f57673078f70bef7fe8d26395a9e2c9eba1b0661add05b99c385c3787fbd32",
-  "tamanoBytes": 12930145,
-  "versionCode": 94
+  "sha256": "818a497481753e8baea10686e95aa25e9e9b99925c9769d07ebf80ca4c73c5a0",
+  "tamanoBytes": 12934241,
+  "versionCode": 95
 }
