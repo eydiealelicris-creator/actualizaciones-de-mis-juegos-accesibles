@@ -2,13 +2,13 @@
   "episodios": [
     {
       "id": "episodio-uno",
-      "titulo": "Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: nueve carreras",
+      "titulo": "Martín Ricca, Diego González, Christopher Uckermann, Imanol Landeta, Fabián Chávez, Vadhir Derbez, Santiago Mirabent, Jorge Trejo, Miguel Martínez y Patricio Borghetti: diez carreras",
       "tema": "Música",
-      "duracion": "dos horas",
+      "duracion": "dos horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-uno/episodio-uno.mp3",
       "fecha": "primero",
-      "huella": "45dee98fd6ba240da7d4fd09000c113b8867a0af9cd7c367553f70e53b2a2308",
-      "versionGrabacion": 6
+      "huella": "fbefeeb5e3bdd8660592537c8403f5c20cd5c1af6f230de4c5e77beb2fe463d6",
+      "versionGrabacion": 7
     },
     {
       "id": "episodio-dos",
@@ -32,13 +32,13 @@
     },
     {
       "id": "episodio-cuatro",
-      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allison Lozz, Nora Cano, Yolanda Ventura, Anahí, Dulce María y Karla Díaz: once chicas",
+      "titulo": "Daniela Luján, Belinda, Danna Paola, Violeta Isfel, María Chacón, Allisson Lozz, Nora Cano, Martha Sabrina, Anahí, Dulce María, Karla Díaz y Yolanda Ventura: doce chicas",
       "tema": "Música",
-      "duracion": "tres horas",
+      "duracion": "dos horas y media y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-cuatro/episodio-cuatro.mp3",
       "fecha": "cuarto",
-      "huella": "9e17c20933f3be9c40a5759d08dc828c725cdab7b63f48bbd6cdbd0e52ab554f",
-      "versionGrabacion": 4
+      "huella": "704dd344fcffd33ab27371408d38936034adaa53fefc7217fe711730e2b8a08b",
+      "versionGrabacion": 5
     },
     {
       "id": "episodio-cinco",
@@ -72,7 +72,7 @@
     },
     {
       "id": "episodio-ocho",
-      "titulo": "Eric Lloyd, Charlie en Santa Cláusula: de niño a la tercera película",
+      "titulo": "Charlie",
       "tema": "Biografías",
       "duracion": "media hora y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-ocho/episodio-ocho.mp3",
@@ -82,13 +82,153 @@
     },
     {
       "id": "episodio-nueve",
-      "titulo": "Jeans, Fandango, Flans y Teens Generation: cuatro grupos de chicas",
+      "titulo": "Fandango, Flans, Pandora, Jeans y Teens Generation: cinco grupos de chicas",
       "tema": "Música",
-      "duracion": "tres horas",
+      "duracion": "tres horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-nueve/episodio-nueve.mp3",
       "fecha": "noveno",
-      "huella": "28e00b8ee37929715a166b1871205cb14dc63964472203a44030c16a68ff5d42",
-      "versionGrabacion": 2
+      "huella": "f6d4fe6b56424aaaa97b5f4368a65e9eb69740001e8000b88b91a465b0c46f88",
+      "versionGrabacion": 3
+    },
+    {
+      "id": "episodio-diez",
+      "titulo": "Caspian",
+      "tema": "Biografías",
+      "duracion": "casi media hora",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-diez/episodio-diez.mp3",
+      "fecha": "décimo",
+      "huella": "90773d0fc976c2548788b6bc4c552025c65a43d977ab8a5f5e9365a188e50fc7",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-veintitres",
+      "titulo": "Kit",
+      "tema": "Biografías",
+      "duracion": "media hora y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-veintitres/episodio-veintitres.mp3",
+      "fecha": "vigésimo tercero",
+      "huella": "135452d4043e58b220aea210cb9a91a630f0515be64796bb1a6e84026017e36f",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-veintiuno",
+      "titulo": "Will",
+      "tema": "Biografías",
+      "duracion": "casi media hora",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-veintiuno/episodio-veintiuno.mp3",
+      "fecha": "vigésimo primero",
+      "huella": "77f0ea328e2963ca64176164e6e5c55cdc2c53297cebe8aae0697d08aa3fdaef",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-veintidos",
+      "titulo": "Warren",
+      "tema": "Biografías",
+      "duracion": "casi media hora",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-veintidos/episodio-veintidos.mp3",
+      "fecha": "vigésimo segundo",
+      "huella": "9329a7dd7c1a3762c24bf12161d4264c14049239f2c6523c217912b2aefcee10",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-doce",
+      "titulo": "Nicolás",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-doce/episodio-doce.mp3",
+      "fecha": "duodécimo",
+      "huella": "a5132fca27c79b78199d2d108abac6a58a44331584c7a71795ca842542ce5c2b",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-once",
+      "titulo": "Michael",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-once/episodio-once.mp3",
+      "fecha": "undécimo",
+      "huella": "8c5f675eebc73a00442f0c7d0761f76753614c946a5552af803bee7689f9ce61",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-trece",
+      "titulo": "Edmund",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-trece/episodio-trece.mp3",
+      "fecha": "decimotercero",
+      "huella": "99dc496d864ffafa105f4801ee12d7560e62832d2fd58eda0e72838227c230a2",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-dieciseis",
+      "titulo": "Jake",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-dieciseis/episodio-dieciseis.mp3",
+      "fecha": "decimosexto",
+      "huella": "eb1b8c989410a3095bfa82ea25f4691fd1224c85a75c82b6788c9682ff309a01",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-dieciocho",
+      "titulo": "Travis",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-dieciocho/episodio-dieciocho.mp3",
+      "fecha": "decimoctavo",
+      "huella": "f948012465ecc35beace431f52e3c110c36abbff9ef1f035841de0627135d001",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-veinte",
+      "titulo": "Izzy",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-veinte/episodio-veinte.mp3",
+      "fecha": "vigésimo",
+      "huella": "469eb6f948a8236aea02960a548ea3700e12ebeb86bdaca46c8f7cbf3ba3dff5",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-diecinueve",
+      "titulo": "Teddy",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-diecinueve/episodio-diecinueve.mp3",
+      "fecha": "decimonoveno",
+      "huella": "a62ee628551f6834582d379a5d3d3613a1b05f973a25935d697141eea36eb0b8",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-diecisiete",
+      "titulo": "Kevin",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-diecisiete/episodio-diecisiete.mp3",
+      "fecha": "decimoséptimo",
+      "huella": "8cb280dae4f36eacd6c097c635f8b7befcf25b4edd9cd13e7dd09166afbacb09",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-catorce",
+      "titulo": "Sam",
+      "tema": "Biografías",
+      "duracion": "casi veinte minutos",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-catorce/episodio-catorce.mp3",
+      "fecha": "decimocuarto",
+      "huella": "252fe014a38a10a18fcdccf2085cbbb4102911880dbb4f89b31b670437cc4061",
+      "versionGrabacion": 1
+    },
+    {
+      "id": "episodio-quince",
+      "titulo": "Jack",
+      "tema": "Biografías",
+      "duracion": "veinte minutos y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-quince/episodio-quince.mp3",
+      "fecha": "decimoquinto",
+      "huella": "23e4eb499a38458c508dbdc3a848cdfcb5bcfb2d8852c544a3a4d59e7ebf4d9e",
+      "versionGrabacion": 1
     }
   ]
 }
