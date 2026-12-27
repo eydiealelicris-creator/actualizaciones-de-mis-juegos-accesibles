@@ -7,8 +7,8 @@
       "duracion": "casi dos horas",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-uno/episodio-uno.mp3",
       "fecha": "primero",
-      "huella": "476b3f3b8e3d51c4fbe854aae7131ad2dff440fe14e64f9669a0af4172ba5a12",
-      "versionGrabacion": 1
+      "huella": "65a0b240fffc471ade06195c2371e3a4e4a3dc2f6e03f483637b8c0906be33a4",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-dos",
@@ -17,8 +17,8 @@
       "duracion": "tres horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-dos/episodio-dos.mp3",
       "fecha": "segundo",
-      "huella": "7cd4abe2bf8fcdb9b50f46a2c27896a8b43e64945dc44901012ca6a7d1f07f58",
-      "versionGrabacion": 1
+      "huella": "dd042b3e059aa26f0a9146283f75fc6def33749d53775087a1a3b9c8c26b4876",
+      "versionGrabacion": 3
     },
     {
       "id": "episodio-tres",
@@ -27,8 +27,8 @@
       "duracion": "dos horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-tres/episodio-tres.mp3",
       "fecha": "tercero",
-      "huella": "3d642b1c9da886d45fcafb68934c01518c9324b8acb1cd888054d86483639c9d",
-      "versionGrabacion": 1
+      "huella": "9fd6017e64829b4456e42fb489714c56a51b1ae356abacc1254dd8a46ac7dbb1",
+      "versionGrabacion": 3
     },
     {
       "id": "episodio-cuatro",
@@ -37,8 +37,8 @@
       "duracion": "dos horas y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-cuatro/episodio-cuatro.mp3",
       "fecha": "cuarto",
-      "huella": "deaf743e4b6e8aa318fb0ba30ead3bca0460c29102096a506ab091c701689636",
-      "versionGrabacion": 1
+      "huella": "8090a78159ef52139d54204ce76779ab06f9e285ebaa0fd53f1825b15d230cbd",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-cinco",
@@ -47,8 +47,8 @@
       "duracion": "casi una hora",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-cinco/episodio-cinco.mp3",
       "fecha": "quinto",
-      "huella": "f6e6cda7c895ba0285738e7ee6d51dcaba92b975b5e40fbee8385c170bda0f75",
-      "versionGrabacion": 1
+      "huella": "a3a161097aaf2b43996c3ff1f65e44bd9d3766a26e4eaaebb3729c1e625277ab",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-seis",
@@ -57,8 +57,8 @@
       "duracion": "una hora y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-seis/episodio-seis.mp3",
       "fecha": "sexto",
-      "huella": "9c53217c425dda53394ad3c2ab6f699c9a815608c46e557dbbceb616e1a8b28d",
-      "versionGrabacion": 1
+      "huella": "2b1aca41bfbe61e2d2caf6eec2c9ac02a11ed29f577f29add9eaa835c1cc666d",
+      "versionGrabacion": 2
     },
     {
       "id": "episodio-siete",
@@ -67,8 +67,8 @@
       "duracion": "una hora y media y un poquito más",
       "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/programa-de-andy-episodio-siete/episodio-siete.mp3",
       "fecha": "séptimo",
-      "huella": "a4c47971d0e8b76c80e5f0847467dc1293769388218d619c7c2e899948a963a4",
-      "versionGrabacion": 1
+      "huella": "b6a7b5442b251031011725e903d785a87a82f5947ad649fad6b334d2dee2d842",
+      "versionGrabacion": 3
     }
   ]
 }
