@@ -79,6 +79,16 @@
       "fecha": "octavo",
       "huella": "a200c3ebab68ff29282fd8549ab912a6483a1f33f9fd8074c461704c1ef910b4",
       "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-nueve",
+      "titulo": "Jeans, Fandango, Flans y Teens Generation: cuatro grupos de chicas",
+      "tema": "Música",
+      "duracion": "tres horas",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-nueve/episodio-nueve.mp3",
+      "fecha": "noveno",
+      "huella": "28e00b8ee37929715a166b1871205cb14dc63964472203a44030c16a68ff5d42",
+      "versionGrabacion": 2
     }
   ]
 }

@@ -1,1 +1,8 @@
-{"apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v29/LaHoraDeEydieYAndy.apk", "novedades": "Ya tienes apartado nuevo de Biografías en tu programa, mi estrellita. Ahí quedó tu parte nueva: Eric Lloyd, Charlie en Santa Cláusula, en forma de biografía desde niño hasta la tercera película, con más enfoque desde que cumplió quince años y empezó a verse más guapetón, en la segunda y en la tercera. También quité completamente la opción de pedir tema nuevo dentro de tu aplicación, también el botón de guardar tema: cuando quieras un tema nuevo, me lo dices en el chat y yo lo agrego a tu programa. Tus episodios, tu lugar guardado y todo lo demás quedan igualitos.", "paquete": "com.eydie.lahoradeeydieyandy", "sha256": "a1cd0eda19a352c4f77f499ba5b3d6afde28e5d2a31282ba9cc5f3d58a0adcdd", "tamanoBytes": 705340, "versionCode": 29}
+{
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v31/LaHoraDeEydieYAndy.apk",
+  "novedades": "Ya quedó ampliada tu parte más nueva, mi estrellita, en Música: Jeans, Fandango, Flans y Teens Generation, cuatro grupos de chicas, toditito. Jeans va desde sus inicios hasta ahorita que ya son JNS, y Teens Generation desde sus inicios hasta lo que está haciendo actualmente. Tus episodios, tu lugar guardado y todo lo demás quedan igualitos.",
+  "paquete": "com.eydie.lahoradeeydieyandy",
+  "sha256": "ac7b30c39d863b9407f4a2ab552606f2a155753246d133f2709db4d2199b2d5f",
+  "tamanoBytes": 705340,
+  "versionCode": 31
+}
