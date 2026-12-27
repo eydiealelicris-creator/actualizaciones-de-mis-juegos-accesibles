@@ -1,8 +1,1 @@
-{
-  "versionCode": 6,
-  "paquete": "com.eydie.lajugueteriadeandy",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-jugueteria-de-andy-v6/LaJugueteriaDeAndy.apk",
-  "sha256": "b4c2e1fe338a1a19d70a382678147584f8ae72127ca7a89bf02f3320669b65f6",
-  "tamanoBytes": 2440796,
-  "novedades": "Ahora Novedades está primerito al abrir La juguetería de Andy, con un botón grande que dice Novedades. Adentro, Buscar actualización también está primerito, para revisar solo cuando tú lo toques si hay una versión nueva. Todo tu diseño, tu avance, tus logros y tus tandas se quedan guardados igual que siempre."
-}
+{"apkUrl":"https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-jugueteria-de-andy-v7/LaJugueteriaDeAndy.apk","novedades":"Ahora Novedades y Ajustes están primeritos al abrir La juguetería de Andy, con botones grandes que dicen Novedades y Ajustes. Adentro de cada uno, Buscar actualización también está primero, para revisar solo cuando tú lo toques si hay una versión nueva. Todo tu diseño, tu avance, tus logros y tus tandas se quedan guardados igual que siempre.","paquete":"com.eydie.lajugueteriadeandy","sha256":"0149a9bf7970dc55899096fc55d4b4ee8cc83cca4f5df44ce20e011061c3c07d","tamanoBytes":2440796,"versionCode":7}
