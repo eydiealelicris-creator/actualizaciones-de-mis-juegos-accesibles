@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
+  "versionCode": 6,
   "paquete": "com.eydie.lajugueteriadeandy",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-jugueteria-de-andy-v5/LaJugueteriaDeAndy.apk",
-  "sha256": "76e3f8b99f50149eaa5e9035eb3333a272dd7e465229c70789976a1a90131426",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-jugueteria-de-andy-v6/LaJugueteriaDeAndy.apk",
+  "sha256": "b4c2e1fe338a1a19d70a382678147584f8ae72127ca7a89bf02f3320669b65f6",
   "tamanoBytes": 2440796,
-  "novedades": "La juguetería de Andy se puso más juvenil: todas las actividades y todos los minijuegos ahora son misiones jóvenes de buscar e investigar. Lo que necesitas no sale luego luego: primero buscas por zonas, investigas las pistas, escuchas si suena cerca, miras el mapa o pides una pista a tu equipo, luego revisas los rincones y al final escoges cómo sacarlo con cuidado. Si buscas en un lugar equivocado, el juego te dice qué encontraste y ese lugar se descarta, sin errores y sin perder tu avance. Tu diseño, tu avance, tus logros y tus tandas de Novedades se quedan guardados igual que siempre."
+  "novedades": "Ahora Novedades está primerito al abrir La juguetería de Andy, con un botón grande que dice Novedades. Adentro, Buscar actualización también está primerito, para revisar solo cuando tú lo toques si hay una versión nueva. Todo tu diseño, tu avance, tus logros y tus tandas se quedan guardados igual que siempre."
 }
