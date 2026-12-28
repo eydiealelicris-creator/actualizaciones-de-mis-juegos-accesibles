@@ -131,6 +131,58 @@
           "tamanoBytes": 14543217
         }
       ]
+    },
+    {
+      "id": "episodio-winnie-pooh",
+      "titulo": "Películas de Winnie Pooh: quince historias completas",
+      "tema": "Películas Disney no navideñas",
+      "duracion": "casi dos horas",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-winnie-pooh/episodio-winnie-pooh.mp3",
+      "fecha": "nuevo",
+      "huella": "4e860752d5505adf5dd723678f27a131858aee0b675bd8e21742853fa48829e5",
+      "versionGrabacion": 2
+    },
+    {
+      "id": "episodio-princesas-disney",
+      "titulo": "Princesas Disney: veintidós historias completas",
+      "tema": "Películas Disney no navideñas",
+      "duracion": "dos horas y media y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-1.bin",
+      "fecha": "nuevo",
+      "huella": "a23229bed428922e21b69ff5e6ec8622983c2ae1cf99b0e6c8948feb6f12162c",
+      "versionGrabacion": 1,
+      "partes": [
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-1.bin",
+          "huella": "97dbceacc3beb73f7ccf8f1b90da198f84af259ef55a74e29a9e16230697191a",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-2.bin",
+          "huella": "381e88c8fec20df5cdc619011055dc655228330e991881d0fa7318a8b076b593",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-3.bin",
+          "huella": "d75dafe88da7d202037a4ed00d9d1b3782feb7f0fb1d2c59f3db1b414cb53894",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-4.bin",
+          "huella": "4a43f85267cc04366939a814887e62058b03b3337b9e35994f205b7482d35f8e",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-5.bin",
+          "huella": "8c571e5d24828ffadd06c50ae2c8ba75c15f19a0a235197e6267e866d8c10430",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-princesas-disney/parte-6.bin",
+          "huella": "ea5a504478b24a655cdb6da31bfd3304be3f9b73d3f93d8da919a5b9f4534e0b",
+          "tamanoBytes": 4804935
+        }
+      ]
     }
   ]
 }
