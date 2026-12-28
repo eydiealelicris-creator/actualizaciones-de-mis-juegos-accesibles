@@ -1,1 +1,8 @@
-{"apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/bob-esponja-de-andy-v1/BobEsponjaDeAndy.apk", "novedades": "Bob Esponja de Andy: diseñar cada escenario completito desde obra negra paso uno luego luego, la piña, Patricio, Calamardo, el Crustáceo Cascarudo todo, Arenita, escuela de manejo, playa, Balde de Carnada, don Cangrejo, campo de medusas, laguna Goo, cine, juguetes, biblioteca, parque, barco pirata, cueva, museo, estación de botes, señora Puff y laboratorio. Encargarse del restaurante, clientes jóvenes con pedido exacto, actividad diaria, digital y manual con Andy solo, minijuegos de buscar e investigar con niveles y sonidos reales de agua, construcción y cocina. Novedades primerito y Buscar actualización adentro; internet solo cuando tú lo toques y aceptes.", "paquete": "com.eydie.bobesponjadeandy", "sha256": "64749c2a48833beb9dc1e42f430b731d0a02791a1609f6b4de087246fe5ff564", "tamanoBytes": 2276320, "versionCode": 1}
+{
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/bob-esponja-de-andy-v2/BobEsponjaDeAndy.apk",
+  "novedades": "Corrección del sonido del agua: ya no suena a pecera. Ahora son burbujas reales bajo el mar, con el agua moviéndose de un lado a otro entre las rocas, como debe ser en Fondo de Bikini. Todo lo demás queda igual: diseñar cada escenario completito, clientes con pedido exacto, actividad diaria, digital y manual con Andy solo, minijuegos y Novedades primerito con Buscar actualización adentro.",
+  "paquete": "com.eydie.bobesponjadeandy",
+  "sha256": "7c5fb18fbded0a297e3e9b27f780e661ff7feba04e8fa953125701a288847582",
+  "tamanoBytes": 2276320,
+  "versionCode": 2
+}
