@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
+  "versionCode": 4,
   "paquete": "com.eydie.elacuariodeandy",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/el-acuario-de-andy-v3/ElAcuarioDeAndy.apk",
-  "sha256": "b281cb0a86c992783c0d22363329bb435d8c686220354ccf24895f568bbb8257",
-  "tamanoBytes": 2887562,
-  "novedades": "Ahora El acuario de Andy se puede actualizar desde adentro del juego: en Novedades y en Ajustes está el botón Buscar actualización, para revisar solo cuando tú lo toques si hay una versión nueva. El internet se usa solo para buscar y descargar esa actualización, nunca para jugar, y nada se descarga sin que tú digas que sí. Tus tandas de Novedades, tu diseño desde obra negra, tu avance y tus logros se quedan guardados igual que siempre."
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/el-acuario-de-andy-v4/ElAcuarioDeAndy.apk",
+  "sha256": "4291b286009740a432e49513fdd9ca3be6ec2791805fae5b17a7514655d9fd34",
+  "tamanoBytes": 2903946,
+  "novedades": "El acuario de Andy mucho más juvenil y moderno: Andy se encarga solo, objeto por objeto. Al abrir pasa algo luego luego con Ahora mismo, los dispositivos de Andy con pedidos en línea, entregas, mensajes, inventario digital y pagos simulados sin dinero real, En vivo hoy y más categorías con retos, festivales, torneos, memoria, ritmo, carreras, rescates e investigación digital. Todo simulado adentro del juego, sin internet real para jugar."
 }

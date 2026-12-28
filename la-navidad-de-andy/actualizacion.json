@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-navidad-de-andy-v9/LaNavidadDeAndy.apk",
+  "novedades": "Mucho más juvenil, moderno y divertido: Andy se encarga solo, objeto por objeto. Celular, tablet y computadora de Andy con pedidos en línea, seguimiento de entregas, mensajes, reseñas, pagos modernos simulados sin dinero real e inventario digital, todo simulado adentro y sin internet real. Evento en vivo simulado, reto de diseño de hoy, colección navideña pieza por pieza, temporadas, y categorías jóvenes modernas con niveles: retos en vivo, entregas exprés, colecciones, festivales, torneos amistosos, memoria larga, ritmo y música, carreras, rescates e investigación digital, además de misterio, escape, estrategia y diseño. Novedades va primerito y Buscar actualización primero adentro. Tu diseño, tu avance y tus logros se quedan como siempre.",
   "paquete": "com.eydie.lanavidaddeandy",
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-navidad-de-andy-v8/LaNavidadDeAndy.apk",
-  "sha256": "3f526a228660b04e7b3a9209358c0097ddc9573bc2da9e3a84bc86afc9650294",
-  "tamanoBytes": 4178229,
-  "novedades": "Actividades y minijuegos más juveniles, con buscar e investigar pistas por zonas y rincones: lo que necesitas tarda un poco en salir y cada búsqueda dice qué encontraste. Tu diseño, tu avance y tus logros se quedan como siempre."
+  "sha256": "aa991246b095b78e437454eccc3708664e7bd17105b5bbdf149d0f595a4c224f",
+  "tamanoBytes": 4198709,
+  "versionCode": 9
 }

@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v33/LaHoraDeEydieYAndy.apk",
-  "novedades": "Corregí un detallito, mi estrellita: Jack ya quedó por dentro de Biografías, al final tras Sam, y ya no sale como episodio suelto por fuera. En Biografías el orden es Charlie, Caspian, Kit, Will, Warren, Nicolás, Michael, Edmund, Jake, Travis, Izzy, Teddy, Kevin, Sam y Jack. Tus episodios, tu lugar guardado y todo lo demás quedan igualitos.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-v37/LaHoraDeEydieYAndy.apk",
+  "novedades": "Le puse el nombre que escogiste, mi estrellita: Biografías de actores guapetones de Disney, y también en la grabación: al empezar, mi saludo ya dice ese nombre. Sigue todo junto en un solo bloque dentro de Biografías, como los otros episodios y no uno por uno, con Charlie primerito dentro y Jack al final, también dentro. En Biografías hay un solo botón. Tus demás partes y tu lugar guardado quedan igualitos.",
   "paquete": "com.eydie.lahoradeeydieyandy",
-  "sha256": "a3b1f271f575b3ee82a98b17a43190aa0f24d5eca73d386759d2aa549eea2eaa",
+  "sha256": "ab465ab3acee3aaec95467f234cdda59dc3ef15a2eb840772ae570456c8dbb56",
   "tamanoBytes": 709436,
-  "versionCode": 33
+  "versionCode": 37
 }
