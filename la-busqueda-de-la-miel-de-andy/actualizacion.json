@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-busqueda-de-la-miel-de-andy-v1/LaBusquedaDeLaMielDeAndy.apk",
-  "novedades": "Mi estrellita: este es tu juego nuevo de Pooh, igualito al de tu consola pero todo aventura: veinte mundos ya creados, tu control rojo y amarillo en pantalla con palanquita, botón de saltar y pantallita con lapicito para descubrir trampillas secretas con más tarros. Nivel fácil y difícil, musiquita bonita como la del juego, y tú haces todo cosa por cosa.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-busqueda-de-la-miel-de-andy-v2/LaBusquedaDeLaMielDeAndy.apk",
+  "novedades": "Mi estrellita: como me pediste, en el menú está el botón grande Continuar donde me quedé, luego luego después de Empezar aventura, y te lleva directo al mundo y lugar exacto donde ibas, hasta adentro de la trampilla si ahí te quedaste. Y cuando la trampilla ya está abierta, aparece primerito el botón grande Entrar a la trampilla para entrar a ver qué hay adentro y buscar ahí tarro por tarro brincando uno por uno, con su botón Salir de la trampilla para regresar. Todo lo demás sigue igual: veinte mundos, tu control rojo y amarillo, nivel fácil y difícil y musiquita bonita como la del juego.",
   "paquete": "com.eydie.labusquedadelamieldeandy",
-  "sha256": "133a36a685ec4f8ee9e288f7b906fd622aba442f2f4e4e2f012c4eeba20972d7",
-  "tamanoBytes": 1599445,
-  "versionCode": 1
+  "sha256": "4ea9688f9b663a1f3a13eb119814e3070a6f46b5b22bf2517cfb83aaaeff6084",
+  "tamanoBytes": 1603541,
+  "versionCode": 2
 }
