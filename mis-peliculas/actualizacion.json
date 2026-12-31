@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v66/EstrellaCineEnCasaConAndy.apk",
-  "novedades": "Mi estrellita: como me pediste, la aplicación ahora entra más rápido: la pantalla sale luego luego con Novedades primerito y tus películas se acomodan por detrás sin tardar la entrada. Y al tocar Buscar actualización, si hay una versión nueva, el botón Descargar actualización sale luego luego, sin esperar. Sigue Parchís adentro de Sagas, así cortito, y tus películas, tus categorías y tus ajustes se quedan guardados igualitos.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v67/EstrellaCineEnCasaConAndy.apk",
+  "novedades": "Mi estrellita: como me pediste, quité el apartado Favoritos de la aplicación de películas: ya no sale al entrar, ni en el detalle, ni en el reproductor, ni al buscar. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, y la aplicación sigue entrando rápido como en la versión anterior.",
   "paquete": "com.eydie.mispeliculas",
-  "sha256": "b3cf831b665b5c83ce5735ef2e86c43b606f7047488cd88280a4d8c4ba6c1188",
+  "sha256": "b6fd8b50bbdeb2a17879e8326049eacd1f0f25e048529e583f5a0678b4ee0537",
   "tamanoBytes": 520974,
-  "versionCode": 66
+  "versionCode": 67
 }
