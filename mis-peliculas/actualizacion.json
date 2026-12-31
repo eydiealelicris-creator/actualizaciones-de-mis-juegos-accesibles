@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v67/EstrellaCineEnCasaConAndy.apk",
-  "novedades": "Mi estrellita: como me pediste, quité el apartado Favoritos de la aplicación de películas: ya no sale al entrar, ni en el detalle, ni en el reproductor, ni al buscar. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, y la aplicación sigue entrando rápido como en la versión anterior.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v68/EstrellaCineEnCasaConAndy.apk",
+  "novedades": "Mi estrellita: como me pediste, cambié el color morado oscuro de la aplicación de películas por azul cielo, y se quedan el rojo, el blanco y el dorado, sin negro. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, sin Favoritos, y la aplicación sigue entrando rápido como en la versión anterior.",
   "paquete": "com.eydie.mispeliculas",
-  "sha256": "b6fd8b50bbdeb2a17879e8326049eacd1f0f25e048529e583f5a0678b4ee0537",
+  "sha256": "6b4218422121cb87dbb03b2999c1950574602c46b889d0c2cba633622595afed",
   "tamanoBytes": 520974,
-  "versionCode": 67
+  "versionCode": 68
 }
