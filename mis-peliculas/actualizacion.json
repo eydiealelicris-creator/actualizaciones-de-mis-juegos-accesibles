@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v68/EstrellaCineEnCasaConAndy.apk",
-  "novedades": "Mi estrellita: como me pediste, cambié el color morado oscuro de la aplicación de películas por azul cielo, y se quedan el rojo, el blanco y el dorado, sin negro. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, sin Favoritos, y la aplicación sigue entrando rápido como en la versión anterior.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v69/EstrellaCineEnCasaConAndy.apk",
+  "novedades": "Mi estrellita: como me pediste, ahora Estrella Cine en casa con Andy sale en Compartir desde tu gestor de archivos con todos los formatos, igual que Estrella Biblioteca, para que metas tus películas luego luego. Se quedan el azul cielo, el rojo, el blanco y el dorado, sin negro. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, sin Favoritos, y la aplicación sigue entrando rápido.",
   "paquete": "com.eydie.mispeliculas",
-  "sha256": "6b4218422121cb87dbb03b2999c1950574602c46b889d0c2cba633622595afed",
+  "sha256": "d0f793bb46cb2512522c7af8379fa33a1bd334526741457fa0a408f8ce488c6c",
   "tamanoBytes": 520974,
-  "versionCode": 68
+  "versionCode": 69
 }
