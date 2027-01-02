@@ -108,6 +108,43 @@
       "versionGrabacion": 2
     },
     {
+      "id": "episodio-peliculas-pixar",
+      "titulo": "Películas de Pixar: diez historias completitas",
+      "tema": "Películas",
+      "duracion": "dos horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-1.bin",
+      "fecha": "nuevo",
+      "huella": "7e5ff722a43217a717b499d8d1666c33356b2a3ed2c3ad65e8ae1617d612fe2f",
+      "versionGrabacion": 1,
+      "partes": [
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-1.bin",
+          "huella": "1180e283add4454ffa8db64c7f40f6fdf0c905760597f59103ac0db725b4b583",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-2.bin",
+          "huella": "13a6bbf3ad8aa9312618a2ef1ecd0896d7a53e6ea964b72669a1f5ced5ceeb9c",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-3.bin",
+          "huella": "7a6523e673d1281fc46a94c704444e97ff692f7ed9834edf3b9b5d749d88d75e",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-4.bin",
+          "huella": "8e73e49c716ef7b23659e8da26058b198e859e784e018d6bfc84f22bb57de15a",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-peliculas-pixar/parte-5.bin",
+          "huella": "c065672ceb7c29b27ef915f2d11b2cc0690dd3c6970a37d1a82019061e427db3",
+          "tamanoBytes": 815355
+        }
+      ]
+    },
+    {
       "id": "episodio-nueve",
       "titulo": "Fandango, Flans, Pandora, Jeans y Teens Generation: cinco grupos de chicas",
       "tema": "Música",
