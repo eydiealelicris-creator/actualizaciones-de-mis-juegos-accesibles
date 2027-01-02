@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v71/EstrellaCineEnCasaConAndy.apk",
-  "novedades": "Mi estrellita: como me pediste, ahora puedes poner play y pausa con el botón de tu audífono: con una película puesta, un toque al botón la pausa y otro toque la sigue donde iba, sin abrir la aplicación, también con la pantalla bloqueada. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, sin Favoritos, y sigue saliendo en Compartir desde tu gestor de archivos con todos los formatos, igual que Estrella Biblioteca. Se quedan el azul cielo, el rojo, el blanco y el dorado, sin negro, y sigue entrando rápido con Novedades primerito.",
+  "apkUrl": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/mis-peliculas-v72/EstrellaCineEnCasaConAndy.apk",
+  "novedades": "Mi estrellita: como me pediste, ahora al abrir la aplicación reviso en silencio si hay una actualización nueva y, si hay, después de mi saludo te aviso con mi voz grabada adentro: tocas Novedades, luego Buscar actualización primerito aquí adentro y luego Descargar actualización primerito, y nada se baja sin que tú lo toques. Si no hay actualización nueva o no hay internet, no suena nada. Y sigue play y pausa con el botón de tu audífono, con la pantalla bloqueada. Tus películas no se borran ni se mueven: siguen guardadas igualitas en sus categorías, con Parchís adentro de Sagas, sin Favoritos, y sigue saliendo en Compartir desde tu gestor de archivos con todos los formatos. Se quedan el azul cielo, el rojo, el blanco y el dorado, sin negro, y sigue entrando rápido con Novedades primerito.",
   "paquete": "com.eydie.mispeliculas",
-  "sha256": "37251eadcef14f36649c3c2d879e0e180b570cf71f6486b1f92ee0d4d3137e5b",
-  "tamanoBytes": 525070,
-  "versionCode": 71
+  "sha256": "7eecd3e25fb7f993cdcd927fded09da2cc54dd77fa6a4570802ab73c085941e6",
+  "tamanoBytes": 639839,
+  "versionCode": 72
 }
