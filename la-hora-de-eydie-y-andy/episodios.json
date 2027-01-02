@@ -61,6 +61,43 @@
       "versionGrabacion": 3
     },
     {
+      "id": "episodio-telenovelas-juveniles-segunda-parte",
+      "titulo": "Telenovelas juveniles, segunda parte: diez historias completitas",
+      "tema": "Novelas",
+      "duracion": "dos horas y un poquito más",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-1.bin",
+      "fecha": "nuevo",
+      "huella": "29375639aa5786d7659578767e59f7f948008bc60fc30b340d3dead44040fad5",
+      "versionGrabacion": 1,
+      "partes": [
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-1.bin",
+          "huella": "75f5619c56331c31299255218a70bbd100f950e6aca44597e44ce1c74b83c34c",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-2.bin",
+          "huella": "e13f88edd64078fbd192577c549fae236494a253549b0198972e01cf07f680c3",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-3.bin",
+          "huella": "1a5d9742193ac5aae5bd9dbff9c4c80d7899d6d32c4de7b790af3d1cef47bb62",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-4.bin",
+          "huella": "f55e323a4547b77e522b979db0eaaa9dba17b21e2246a6c24f95365fb7bf0bcc",
+          "tamanoBytes": 14543220
+        },
+        {
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-telenovelas-juveniles-segunda-parte/parte-5.bin",
+          "huella": "f10ccced43b531cc61475b5d6b67aabf8d1757cf8c67c7301ae2fce6c970b3e9",
+          "tamanoBytes": 2086779
+        }
+      ]
+    },
+    {
       "id": "episodio-siete",
       "titulo": "Películas navideñas de Disney: siete historias completas",
       "tema": "Películas",
@@ -226,28 +263,28 @@
       "titulo": "Conciertos en vivo: primera parte, diez conciertos completitos",
       "tema": "Conciertos en vivo",
       "duracion": "dos horas",
-      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/conciertos-en-vivo/parte-1.bin",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-conciertos-en-vivo/parte-1.bin",
       "fecha": "nuevo",
       "huella": "3986c47d1f53164e56ff1121792c7a392913ee563f9df97bb413779ef4141e9c",
       "versionGrabacion": 1,
       "partes": [
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/conciertos-en-vivo/parte-1.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-conciertos-en-vivo/parte-1.bin",
           "huella": "ef1724bca2cc265014889a585926b0042dda7f5491c620c88f282aa421107667",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/conciertos-en-vivo/parte-2.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-conciertos-en-vivo/parte-2.bin",
           "huella": "e5afdb42bc3ac0f960006310eb9b14cad9dbc12cfef29e4352957955525685bb",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/conciertos-en-vivo/parte-3.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-conciertos-en-vivo/parte-3.bin",
           "huella": "0c7feeda9881b9926c5a805c110ce98bc9f32c15027a9d42320673181a01f610",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/conciertos-en-vivo/parte-4.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-conciertos-en-vivo/parte-4.bin",
           "huella": "03a8abd4262c72992a44c6b72e942359224897be6e32e11ccd436acac74c7a2b",
           "tamanoBytes": 13954671
         }
@@ -258,33 +295,33 @@
       "titulo": "Datos curiosos: primera parte, diez historias completitas",
       "tema": "Datos curiosos",
       "duracion": "dos horas y un poquito más",
-      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-1.bin",
+      "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-1.bin",
       "fecha": "nuevo",
       "huella": "d8bd933270df43505489bccd4a4aa30e0fbd6311f1041a35687137c6839e93eb",
       "versionGrabacion": 1,
       "partes": [
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-1.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-1.bin",
           "huella": "c7143b6e4419d5782850198e4696b4549bb3514a4c529522980fdb0dbfd5c50d",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-2.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-2.bin",
           "huella": "04316b100b0e806cc8f3048ace7d1958ab70b7d1ba4e4802e565a6deae22198f",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-3.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-3.bin",
           "huella": "f994514a8b68479a89874d1aa4fd07615d71dcaee064d69c87dfed1552160191",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-4.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-4.bin",
           "huella": "a0a2dae51c29c4264b638e595be5dc634c1a4f5e08e99dabb76b2d4bc2c036ce",
           "tamanoBytes": 14543220
         },
         {
-          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/datos-curiosos/parte-5.bin",
+          "url": "https://github.com/eydiealelicris-creator/actualizaciones-de-mis-juegos-accesibles/releases/download/la-hora-de-eydie-y-andy-episodio-datos-curiosos/parte-5.bin",
           "huella": "16baf16d708d16fea89aa1fb1e386840c60a7a945f070743e6702c31104e32df",
           "tamanoBytes": 672315
         }
